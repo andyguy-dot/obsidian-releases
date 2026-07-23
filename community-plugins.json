@@ -41830,5 +41830,12 @@
     "author": "Thomas",
     "description": "Renders Apple-style map previews of embedded GPX files, with workout stats and offline caching. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "tschoffelen/obsidian-gpx"
-  }
+  },
+  {
+		"id": "team-manager",
+		"name": "Team Manager",
+		"author": "André",
+		"description": "Manage your team: people with cadence health, 1:1s with agenda buffers, a projects Kanban, performance notes, and a universal quick capture.",
+		"repo": "andyguy-dot/obsidian-team-manager"
+	}
 ]
